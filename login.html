@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FundsAudit Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login-container">
+    <h2>FundsAudit Login</h2>
+    <form id="loginForm">
+      <label>Email:</label>
+      <input type="email" name="email" placeholder="Enter your email" required>
+      <label>Password:</label>
+      <input type="password" name="password" placeholder="Enter your password" required>
+      <button type="submit">Login</button>
+    </form>
+    <p id="message"></p>
+  </div>
+
+  <script>
+    // This is just a demo - no backend call
+    document.getElementById("loginForm").addEventListener("submit", function(e){
+      e.preventDefault();
+      const email = this.email.value;
+      const password = this.password.value;
+      document.getElementById("message").innerText = 
+        `Login attempted for ${email} (password hidden)`;
+    });
+  </script>
+</body>
+</html>
